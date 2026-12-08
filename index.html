@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Text Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="editor">
+    <header>
+      <h2>📝 My Notepad</h2>
+      <div class="toolbar">
+        <button onclick="newFile()">New</button>
+        <button onclick="openFile()">Open</button>
+        <button onclick="saveFile()">Save</button>
+        <button onclick="toggleTheme()">Theme</button>
+        <input type="file" id="fileInput" accept=".txt,text/plain" hidden>
+      </div>
+    </header>
+
+    <textarea id="textArea"
+      placeholder="Start typing here..."></textarea>
+
+    <footer>
+      <span id="wordCount">Words: 0</span>
+      <span id="charCount">Characters: 0</span>
+      <span id="status">Ready</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
