@@ -1,0 +1,100 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #e9edf3;
+  padding: 25px;
+}
+
+.editor {
+  max-width: 1000px;
+  height: 85vh;
+  margin: auto;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #0002;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  padding: 18px;
+  background: #26364a;
+  color: white;
+}
+
+.toolbar {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  padding: 9px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #fff;
+  color: #26364a;
+}
+
+button:hover {
+  background: #cbd9e9;
+}
+
+textarea {
+  flex: 1;
+  width: 100%;
+  padding: 20px;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 17px;
+  line-height: 1.6;
+  font-family: Consolas, monospace;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 12px 18px;
+  background: #26364a;
+  color: white;
+  font-size: 13px;
+  gap: 10px;
+}
+
+body.dark {
+  background: #111827;
+}
+
+body.dark .editor {
+  background: #1e293b;
+}
+
+body.dark textarea {
+  background: #1e293b;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 8px;
+  }
+
+  .editor {
+    height: 95vh;
+  }
+
+  footer {
+    font-size: 11px;
+  }
+}
